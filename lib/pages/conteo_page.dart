@@ -1,5 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/conteo_repository.dart';
 import '../models/conteo.dart';
 import 'escaner_page.dart';
